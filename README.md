@@ -10,8 +10,6 @@ Template) 기반 ```README.md```가 포함되어
 
 # 레포지토리 구조
 ```bash
-# 디렉토리 구조는 본 코드블럭을 참고하여 작성합니다.
-# README파일에 작성할 떈  bash코드펜스에 넣어야 구조를 볼 수 있습니다. :)
 AIFFEL_Quest_LLM
 ├── DL                  # 머신러닝과 딥러닝(Deep Learning) 기초 모듈의 퀘스트
 │   └── DL01
