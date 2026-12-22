@@ -1,4 +1,4 @@
-<img width="1187" height="191" alt="image" src="https://github.com/user-attachments/assets/6d393d00-45be-4c32-8765-5359ae2d111c" /># AIFFEL Campus Online Code Peer Review Templete
+# AIFFEL Campus Online Code Peer Review Templete
 - 코더 : 주재윤
 - 리뷰어 : 송민나
 
@@ -7,6 +7,7 @@
 - [ ]  **1. 주어진 문제를 해결하는 완성된 코드가 제출되었나요?**
 
      프로젝트 1:
+<img width="1187" height="191" alt="image" src="https://github.com/user-attachments/assets/6d393d00-45be-4c32-8765-5359ae2d111c" />
 <img width="618" height="639" alt="image" src="https://github.com/user-attachments/assets/7f4ce19c-934c-4645-a214-e8968629cdc0" />
 저와 동일한 값으로 Learning_Rate랑 반복 횟수를 조정하신 것 같습니다. 성공적으로 MSE값을 3000 이하로 낮췄습니다.
 
